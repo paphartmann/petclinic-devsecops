@@ -11,7 +11,7 @@ recursos, e tutores, que podem consultar apenas os próprios dados e animais. A
 autenticação é feita pelo endpoint de login; `/health` é público.
 
 | Método | Rota |
-| --- | --- | --- |
+| --- | --- |
 | `GET` | `/health` |
 | `POST` | `/api/auth/login` |
 | `GET` | `/api/owners?lastName=` |
