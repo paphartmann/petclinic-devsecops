@@ -1,5 +1,7 @@
 {
-  "version": "2.2.0",
+  "version": "2.6.2",
+  "release_version": "",
+  "released_at": "",
   "summary": {
     "title": "PetClinic",
     "owner": "Pedro Arthur Pamplona Hartmann",
@@ -7,6 +9,9 @@
     "id": 0
   },
   "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
     "contributors": [],
     "diagrams": [
       {
@@ -15,7 +20,7 @@
         "diagramType": "STRIDE",
         "placeholder": "New Threat Model",
         "thumbnail": "",
-        "version": "2.2.0",
+        "version": "2.0",
         "description": "DFD inicial do PetClinic. Os elementos estão posicionados; a análise STRIDE será feita pelo autor.",
         "cells": [
           {
@@ -110,30 +115,31 @@
           {
             "shape": "flow",
             "id": "fluxo-cliente-api",
+            "width": 200,
+            "height": 100,
             "zIndex": 4,
+            "connector": "smooth",
             "source": {
-              "x": 240,
-              "y": 270
+              "cell": "petclinic-cliente"
             },
             "target": {
-              "x": 380,
-              "y": 270
+              "cell": "petclinic-api"
             },
-            "sourceId": "petclinic-cliente",
-            "targetId": "petclinic-api",
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 2,
+                "strokeWidth": 1,
                 "targetMarker": {
                   "name": "block"
-                }
+                },
+                "strokeDasharray": null
               }
             },
+            "vertices": [],
             "labels": [
               {
                 "attrs": {
-                  "text": {
+                  "label": {
                     "text": "Requisições HTTP/JSON"
                   }
                 },
@@ -157,30 +163,31 @@
           {
             "shape": "flow",
             "id": "fluxo-api-banco",
+            "width": 200,
+            "height": 100,
             "zIndex": 5,
+            "connector": "smooth",
             "source": {
-              "x": 560,
-              "y": 270
+              "cell": "petclinic-api"
             },
             "target": {
-              "x": 720,
-              "y": 270
+              "cell": "petclinic-banco"
             },
-            "sourceId": "petclinic-api",
-            "targetId": "petclinic-banco",
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 2,
+                "strokeWidth": 1,
                 "targetMarker": {
                   "name": "block"
-                }
+                },
+                "strokeDasharray": null
               }
             },
+            "vertices": [],
             "labels": [
               {
                 "attrs": {
-                  "text": {
+                  "label": {
                     "text": "Consultas SQL"
                   }
                 },
