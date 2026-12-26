@@ -21,7 +21,7 @@
         "placeholder": "New Threat Model",
         "thumbnail": "",
         "version": "2.0",
-        "description": "DFD inicial do PetClinic. Os elementos estão posicionados; a análise STRIDE será feita pelo autor.",
+        "description": "DFD inicial do PetClinic.",
         "cells": [
           {
             "position": {
