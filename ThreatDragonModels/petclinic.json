@@ -8,8 +8,203 @@
   },
   "detail": {
     "contributors": [],
-    "diagrams": [],
-    "diagramTop": 0,
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "DFD - Escopo básico",
+        "diagramType": "STRIDE",
+        "placeholder": "New Threat Model",
+        "thumbnail": "",
+        "version": "2.2.0",
+        "description": "DFD inicial do PetClinic. Os elementos estão posicionados; a análise STRIDE será feita pelo autor.",
+        "cells": [
+          {
+            "position": {
+              "x": 80,
+              "y": 220
+            },
+            "size": {
+              "width": 160,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "Cliente"
+              }
+            },
+            "shape": "actor",
+            "id": "petclinic-cliente",
+            "zIndex": 1,
+            "data": {
+              "name": "Cliente",
+              "description": "Usuário externo da API: funcionário ou tutor.",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 380,
+              "y": 220
+            },
+            "size": {
+              "width": 180,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "API PetClinic"
+              }
+            },
+            "shape": "process",
+            "id": "petclinic-api",
+            "zIndex": 2,
+            "data": {
+              "name": "API PetClinic",
+              "description": "Backend em Rust para autenticação e operações de donos, animais e consultas.",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "privilegeLevel": "Serviço backend"
+            }
+          },
+          {
+            "position": {
+              "x": 720,
+              "y": 220
+            },
+            "size": {
+              "width": 170,
+              "height": 100
+            },
+            "attrs": {
+              "text": {
+                "text": "Banco de dados"
+              }
+            },
+            "shape": "store",
+            "id": "petclinic-banco",
+            "zIndex": 3,
+            "data": {
+              "name": "Banco de dados",
+              "description": "SQLite com dados de usuários, donos, animais e consultas.",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isALog": false,
+              "storesCredentials": false,
+              "isEncrypted": false,
+              "isSigned": false
+            }
+          },
+          {
+            "shape": "flow",
+            "id": "fluxo-cliente-api",
+            "zIndex": 4,
+            "source": {
+              "x": 240,
+              "y": 270
+            },
+            "target": {
+              "x": 380,
+              "y": 270
+            },
+            "sourceId": "petclinic-cliente",
+            "targetId": "petclinic-api",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "strokeWidth": 2,
+                "targetMarker": {
+                  "name": "block"
+                }
+              }
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "text": {
+                    "text": "Requisições HTTP/JSON"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "data": {
+              "name": "Requisições HTTP/JSON",
+              "description": "Chamadas do cliente à API, incluindo login e operações da aplicação.",
+              "type": "tm.Flow",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "protocol": "HTTPS",
+              "isEncrypted": true,
+              "isPublicNetwork": true
+            }
+          },
+          {
+            "shape": "flow",
+            "id": "fluxo-api-banco",
+            "zIndex": 5,
+            "source": {
+              "x": 560,
+              "y": 270
+            },
+            "target": {
+              "x": 720,
+              "y": 270
+            },
+            "sourceId": "petclinic-api",
+            "targetId": "petclinic-banco",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "strokeWidth": 2,
+                "targetMarker": {
+                  "name": "block"
+                }
+              }
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "text": {
+                    "text": "Consultas SQL"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "data": {
+              "name": "Consultas SQL",
+              "description": "A API acessa os dados persistidos no SQLite.",
+              "type": "tm.Flow",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "protocol": "SQL",
+              "isEncrypted": false,
+              "isPublicNetwork": false
+            }
+          }
+        ]
+      }
+    ],
+    "diagramTop": 1,
     "reviewer": "",
     "threatTop": 0
   }
