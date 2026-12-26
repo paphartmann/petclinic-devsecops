@@ -1,0 +1,16 @@
+{
+  "version": "2.2.0",
+  "summary": {
+    "title": "PetClinic",
+    "owner": "Pedro Arthur Pamplona Hartmann",
+    "description": "Modelagem de ameaças em DFD do escopo básico da aplicação PetClinic em Rust.",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "",
+    "threatTop": 0
+  }
+}
