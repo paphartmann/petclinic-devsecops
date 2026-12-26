@@ -20,12 +20,45 @@
         "diagramType": "STRIDE",
         "placeholder": "New Threat Model",
         "thumbnail": "",
-        "version": "2.0",
+        "version": "2.6.2",
         "description": "DFD inicial do PetClinic.",
         "cells": [
           {
             "position": {
-              "x": 80,
+              "x": 530,
+              "y": 145
+            },
+            "size": {
+              "width": 640,
+              "height": 250
+            },
+            "attrs": {
+              "label": {
+                "text": "Trust Boundary"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "d808276f-c5a1-4a13-b5d7-fe661728ef3b",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "fluxo-cliente-api"
+              ],
+              "containedElements": [
+                "petclinic-api",
+                "petclinic-banco"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 70,
               "y": 220
             },
             "size": {
@@ -35,11 +68,99 @@
             "attrs": {
               "text": {
                 "text": "Cliente"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
               }
             },
+            "visible": true,
             "shape": "actor",
-            "id": "petclinic-cliente",
             "zIndex": 1,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "74b50a2f-9be8-440b-ad9e-89c72f87524e"
+                },
+                {
+                  "group": "right",
+                  "id": "9a4d40a3-e094-4c4f-af08-7b4d2c2884b0"
+                },
+                {
+                  "group": "bottom",
+                  "id": "7e91e63f-5dc3-4f54-8cf1-93f158636071"
+                },
+                {
+                  "group": "left",
+                  "id": "05938864-400c-40e4-adb8-26476a977c35"
+                }
+              ]
+            },
+            "id": "petclinic-cliente",
             "data": {
               "name": "Cliente",
               "description": "Usuário externo da API: funcionário ou tutor.",
@@ -47,13 +168,31 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "3e5b6a51-8821-4f26-b9d1-f82566ad9cb7",
+                  "title": "Client Spoofing",
+                  "status": "Accepted",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "If an attacker obtains possession of the authentication token, the attacker can impersonate the user.",
+                  "mitigation": "Use cryptography to protect the authentication token in transit. After the user has gotten the token, there is no way to guarantee the user won't leak it.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 5,
+                  "score": ""
+                }
+              ],
+              "hasOpenThreats": false,
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
             }
           },
           {
             "position": {
-              "x": 380,
+              "x": 530,
               "y": 220
             },
             "size": {
@@ -63,11 +202,99 @@
             "attrs": {
               "text": {
                 "text": "API PetClinic"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
               }
             },
+            "visible": true,
             "shape": "process",
-            "id": "petclinic-api",
             "zIndex": 2,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "3b5751c4-9aa9-4376-aab7-8c674a2ddaf5"
+                },
+                {
+                  "group": "right",
+                  "id": "6fe9fca6-0ffc-453c-9270-16f390222c0a"
+                },
+                {
+                  "group": "bottom",
+                  "id": "e14aa098-5804-45c6-84b3-b0d708399bb1"
+                },
+                {
+                  "group": "left",
+                  "id": "4dbd0671-4135-424a-a849-52018ff32dc9"
+                }
+              ]
+            },
+            "id": "petclinic-api",
             "data": {
               "name": "API PetClinic",
               "description": "Backend em Rust para autenticação e operações de donos, animais e consultas.",
@@ -75,14 +302,36 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "7ca2edcb-8093-4641-9771-762bfda15aa2",
+                  "title": "DoS",
+                  "status": "Accepted",
+                  "severity": "TBD",
+                  "type": "Denial of service",
+                  "description": "Attacker(s) can flood the server with superfluous HTTP requests, exhausting resources.",
+                  "mitigation": "Use a (D)DoS protection service, such as Cloudflare's.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 10,
+                  "score": ""
+                }
+              ],
               "hasOpenThreats": false,
-              "privilegeLevel": "Serviço backend"
+              "privilegeLevel": "Serviço backend",
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
             "position": {
-              "x": 720,
+              "x": 960,
               "y": 220
             },
             "size": {
@@ -92,11 +341,102 @@
             "attrs": {
               "text": {
                 "text": "Banco de dados"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
               }
             },
+            "visible": true,
             "shape": "store",
-            "id": "petclinic-banco",
             "zIndex": 3,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "4f335f74-fb27-4f2c-9367-f84333ac14f1"
+                },
+                {
+                  "group": "right",
+                  "id": "3ede7236-cbe5-4037-8013-a7ff81a933d6"
+                },
+                {
+                  "group": "bottom",
+                  "id": "a8f3e4a9-3875-41b9-a59f-73b38d0a3ee1"
+                },
+                {
+                  "group": "left",
+                  "id": "03e7c6a8-ad1e-4f6d-9452-2ad0aae64620"
+                }
+              ]
+            },
+            "id": "petclinic-banco",
             "data": {
               "name": "Banco de dados",
               "description": "SQLite com dados de usuários, donos, animais e consultas.",
@@ -114,105 +454,101 @@
           },
           {
             "shape": "flow",
-            "id": "fluxo-cliente-api",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 4,
             "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Requisições HTTP/JSON",
+              "description": "Chamadas do cliente à API, incluindo login e operações da aplicação.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": true,
+              "protocol": "HTTPS",
+              "threats": [],
+              "trustBoundaryIds": [
+                "d808276f-c5a1-4a13-b5d7-fe661728ef3b"
+              ]
+            },
+            "labels": [
+              "Requisições HTTP/JSON"
+            ],
+            "id": "fluxo-cliente-api",
             "source": {
               "cell": "petclinic-cliente"
             },
             "target": {
               "cell": "petclinic-api"
             },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
             "attrs": {
               "line": {
                 "stroke": "#333333",
-                "strokeWidth": 1,
                 "targetMarker": {
                   "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
                 },
                 "strokeDasharray": null
               }
             },
-            "vertices": [],
-            "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "Requisições HTTP/JSON"
-                  }
-                },
-                "position": 0.5
-              }
-            ],
-            "data": {
-              "name": "Requisições HTTP/JSON",
-              "description": "Chamadas do cliente à API, incluindo login e operações da aplicação.",
-              "type": "tm.Flow",
-              "isTrustBoundary": false,
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "protocol": "HTTPS",
-              "isEncrypted": true,
-              "isPublicNetwork": true
-            }
-          },
-          {
-            "shape": "flow",
-            "id": "fluxo-api-banco",
             "width": 200,
             "height": 100,
             "zIndex": 5,
             "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Consultas SQL",
+              "description": "A API acessa os dados persistidos no SQLite.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "SQL",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Consultas SQL"
+            ],
+            "id": "fluxo-api-banco",
             "source": {
               "cell": "petclinic-api"
             },
             "target": {
               "cell": "petclinic-banco"
             },
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "strokeWidth": 1,
-                "targetMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "vertices": [],
-            "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "Consultas SQL"
-                  }
-                },
-                "position": 0.5
-              }
-            ],
-            "data": {
-              "name": "Consultas SQL",
-              "description": "A API acessa os dados persistidos no SQLite.",
-              "type": "tm.Flow",
-              "isTrustBoundary": false,
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "protocol": "SQL",
-              "isEncrypted": false,
-              "isPublicNetwork": false
-            }
+            "vertices": []
           }
         ]
       }
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 0
+    "threatTop": 11
   }
 }
