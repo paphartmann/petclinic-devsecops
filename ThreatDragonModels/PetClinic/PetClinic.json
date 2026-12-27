@@ -486,13 +486,6 @@
                 "informationDisclosure": 2,
                 "denialOfService": 0
               }
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -568,7 +561,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Consultas SQL",
-              "description": "A API acessa os dados persistidos no SQLite.",
+              "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -706,6 +699,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 25
+    "threatTop": 28
   }
 }
