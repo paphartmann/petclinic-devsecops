@@ -9,15 +9,15 @@ Accepted
 ## Context
 
 We need to choose a web framework for the API server.
-The framework should balance ease of use with the performance guarantees of Rust,
-while providing enough maturity and active maintenance to support continued development.
-Rocket is being considered because it offers an ergonomic routing API,
-built-in support for common web application concerns, and sensible defaults.
+The main criteria are mature, actively maintained libraries.
 
 ## Decision
 
 The project will use Rocket as the web framework for the API server.
-Rocket will provide HTTP routing, request handling and JSON serialization.
+Rocket is selected because it is a mature, actively maintained Rust library
+that has a sufficiently stable API and ecosystem support for continued development.
+This is also due to its simple API, routing macros, and integration with Rust's
+type system and performance characteristics.
 
 ## Consequences
 
