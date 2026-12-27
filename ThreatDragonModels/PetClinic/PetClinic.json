@@ -344,11 +344,13 @@
                 "text": "Banco de dados"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -445,12 +447,52 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
+              "threats": [
+                {
+                  "id": "7e7513cd-0f43-4c4b-9a0d-35eb35df61f2",
+                  "title": "SQL injection",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "Database can interpret the SQL command in undesirable ways if it is concatenated with the user data without sanitization. It can be tampering if the SQL command injected modifies data.",
+                  "mitigation": "Parameterize SQL commands.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 24,
+                  "score": ""
+                },
+                {
+                  "id": "6f4f2d15-0dd7-42da-9a54-04dbd4964ee8",
+                  "title": "SQL injection",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Information disclosure",
+                  "description": "Database can interpret the SQL query in undesirable ways if query is concatenated with the user data without sanitization. It can be information disclosure if the command queries data and it is returned to the user.",
+                  "mitigation": "Parameterize the SQL command.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 25,
+                  "score": ""
+                }
+              ],
+              "hasOpenThreats": true,
               "isALog": false,
               "storesCredentials": true,
               "isEncrypted": false,
-              "isSigned": false
+              "isSigned": false,
+              "threatFrequency": {
+                "tampering": 3,
+                "repudiation": 0,
+                "informationDisclosure": 2,
+                "denialOfService": 0
+              }
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -548,7 +590,12 @@
             "target": {
               "cell": "petclinic-banco"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 800,
+                "y": 190
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -601,12 +648,64 @@
                 "y": 380
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Respostas das consultas SQL",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Respostas das consultas SQL"
+            ],
+            "id": "cfb5de30-6d8d-4659-b82b-c4034225f398",
+            "source": {
+              "x": 960,
+              "y": 300
+            },
+            "target": {
+              "x": 670,
+              "y": 300
+            },
+            "vertices": [
+              {
+                "x": 830,
+                "y": 360
+              }
+            ]
           }
         ]
       }
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 14
+    "threatTop": 25
   }
 }
