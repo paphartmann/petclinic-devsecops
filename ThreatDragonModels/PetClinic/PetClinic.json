@@ -16,12 +16,12 @@
     "diagrams": [
       {
         "id": 0,
-        "title": "DFD - Escopo básico",
+        "title": "DFD",
         "diagramType": "STRIDE",
         "placeholder": "New Threat Model",
         "thumbnail": "",
         "version": "2.6.2",
-        "description": "DFD inicial do PetClinic.",
+        "description": "DFD do PetClinic.",
         "cells": [
           {
             "position": {
