@@ -297,7 +297,7 @@
             "id": "petclinic-api",
             "data": {
               "name": "API PetClinic",
-              "description": "Backend em Rust para autenticação e operações de donos, animais e consultas.",
+              "description": "Backend em Rust, usando o framework Rocket, para autenticação e operações de donos, animais e consultas.",
               "type": "tm.Process",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -328,6 +328,13 @@
                 "elevationOfPrivilege": 0
               },
               "isWebApplication": true
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
