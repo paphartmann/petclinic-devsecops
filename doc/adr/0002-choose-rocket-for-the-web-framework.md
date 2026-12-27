@@ -13,7 +13,7 @@ The main criteria are mature, actively maintained libraries.
 
 ## Decision
 
-We will use Rocket as the web framework for the API server.
+The project will use Rocket as the web framework for the API server.
 Rocket is selected because it is a mature, actively maintained Rust library
 that has a sufficiently stable API and ecosystem support for continued development.
 This is also due to its simple API, routing macros, and integration with Rust's type system.
