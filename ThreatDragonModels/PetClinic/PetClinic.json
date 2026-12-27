@@ -474,7 +474,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Requisições HTTP/JSON",
-              "description": "Chamadas do cliente à API, incluindo login e operações da aplicação.",
+              "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -570,21 +570,21 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Respostas HTTP/JSON",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
+              "isEncrypted": true,
+              "isPublicNetwork": true,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Respostas HTTP/JSON"
             ],
             "id": "bd8875cc-076f-49cb-9ad3-5295136b40fd",
             "source": {
