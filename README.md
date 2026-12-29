@@ -55,7 +55,7 @@ As caixas indicam o estado atual e podem ser atualizadas conforme o projeto evol
 - [x] Registrar as rotas da API listadas acima.
 - [x] Implementar a resposta de `GET /health`.
 - [ ] Definir requisitos verificáveis de segurança (ASVS) e requisitos de proteção de dados.
-- [ ] Criar DFD, aplicar STRIDE e registrar ameaças priorizadas.
+- [x] Criar DFD, aplicar STRIDE e registrar ameaças priorizadas.
 - [ ] Registrar decisões arquiteturais em ADRs.
 - [ ] Implementar donos com SQLite, migrações, validação de entradas e consultas parametrizadas.
 - [ ] Implementar autenticação com Argon2id e JWT de curta duração.
