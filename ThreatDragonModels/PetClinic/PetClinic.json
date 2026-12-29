@@ -204,8 +204,8 @@
                 "text": "API PetClinic"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -315,9 +315,22 @@
                   "new": false,
                   "number": 10,
                   "score": ""
+                },
+                {
+                  "id": "51c67614-a22a-49d3-b87b-beac29c3ec7e",
+                  "title": "Unauthorized privilege escalation",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Elevation of privilege",
+                  "description": "An attacker may exploit weaknesses in authentication or authorization to perform API operations or access resources beyond the privileges granted to their account.",
+                  "mitigation": "Enforce authentication and authorization on the server for every request. Apply least privilege, verify role and resource ownership, and test that unauthorized requests are denied.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 29,
+                  "score": ""
                 }
               ],
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "privilegeLevel": "Serviço backend",
               "threatFrequency": {
                 "spoofing": 0,
@@ -325,16 +338,9 @@
                 "repudiation": 0,
                 "informationDisclosure": 0,
                 "denialOfService": 1,
-                "elevationOfPrivilege": 0
+                "elevationOfPrivilege": 1
               },
               "isWebApplication": true
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -706,6 +712,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 28
+    "threatTop": 29
   }
 }
