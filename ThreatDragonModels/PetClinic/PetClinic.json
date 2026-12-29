@@ -4,7 +4,7 @@
   "released_at": "",
   "summary": {
     "title": "PetClinic",
-    "owner": "",
+    "owner": "Pedro Arthur Pamplona Hartmann",
     "description": "Modelagem de ameaças em DFD da aplicação PetClinic em Rust.",
     "id": 0
   },
