@@ -8,7 +8,7 @@ Accepted
 
 ## Context
 
-We need to choose a web framework for the API server.
+A web framework needs to be chosen for the API server.
 The main criteria are mature, actively maintained libraries.
 
 ## Decision
